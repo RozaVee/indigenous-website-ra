@@ -1,0 +1,289 @@
+* {
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: antiquewhite;
+}
+
+.nav-logo img {
+    width: 130px;
+}
+
+a {
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+a:visited {
+    color: blue;
+}
+
+#header-container {
+    background-image: url(Images/andrew-james-lQA8GRqgczY-unsplash.jpg);
+    background-size: cover;
+    height: 500px;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin: 0 auto;
+}
+
+.history-header {
+    display: flex;
+    width: 100%;
+    gap: 15px;
+    background-color: white;
+    height: 35rem;
+    padding: 60px;
+}
+
+.history-image {
+    width: 70%;
+}
+
+.history-image img {
+    width: 100%;
+    height: 110%;
+    object-fit: cover;
+    border-radius: 12px;
+} 
+
+.history-text {
+    width: 30%;
+    padding: 20px;
+    display: flex;
+    justify-content: flex-end;
+    flex-direction: column;
+}
+
+.history-highlights {
+    display: flex;
+    background-color: white;
+    justify-content: center;
+    gap: 20px;
+    height: 30rem;
+}
+
+.history-column {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    border-style: solid;
+    border-radius: 10px 20px 30px 40px;
+    border-width: 2px;
+}
+
+.history-button {
+    padding: 8px 10px;
+    border: none;
+    border-radius: 6px;
+    background-color: blue;
+}
+
+.history-button:hover {
+    background-color: green 
+}
+
+.dance-styles {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-around;
+    gap: 15px;
+    background-color: white;
+    height: auto;
+    margin: 10px 20px;
+    padding: 20px 30px;
+    border: 0;
+}
+
+.dance-point {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    height: 20rem;
+    flex-direction: column;
+    padding: 0px 10px;
+    margin: 10px 0;
+}
+
+.dance-point h3 {
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+.dance-point p {
+    margin-top: 0;
+}
+
+.dance-point img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+    border-radius: 12px;
+}
+
+.history-titles {
+    text-align: center;   
+}
+
+.image-header {
+    position: relative;
+    width: 100%;
+}
+
+.image-header img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+}
+
+.header-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+}
+
+.header-buttons {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    display: flex;
+    gap: 15px;
+    transform: translateX(-50%)
+}
+
+.home-button {
+    background-color: #fff;
+    color: #000000;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.home-button:hover {
+    background-color: bisque;
+}
+
+.contact-section {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    max-width: 1500px;
+    margin: 60px auto 0 auto;
+    padding: 0 40px;
+}
+
+.contact-text {
+    width: 50%;
+    padding-right: 60px;
+}
+
+.contact-text p{
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.contact-form {
+    width: 45%;
+}
+
+.footer-list {
+    text-align: center;
+    margin: 60px;
+}
+
+.contact-banner {
+    height: 40rem;
+    background-image: url("Images/IMG_0511.JPG");
+    background-size: cover;
+    background-position: center;
+}
+
+.home-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.home-grid img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    margin-top: 40px;
+}
+
+.home-section {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin: 10px 20px 10px;
+}
+
+.home-text-section {
+    margin: 10px 20px 10px;
+    padding: 20;
+    border: 20px;
+}
+
+.home-image {
+    flex: 1;
+    width: 100%;
+    display: block;
+    border: 30px;
+    margin: 50px;
+}
+
+.home-image img {
+    height: 40rem;
+    border-radius: 40px;
+}
+
+#no-bullets {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-list {
+    margin-top: 8rem;
+    text-align: center;
+}
+
+.header-margins {
+    margin-left: 60px;
+}
+
+.header-center {
+    text-align: center;
+    align-items: center;
+}
+
+.question-text {
+    text-transform: uppercase;
+}
+
+.history-timeline {
+    align-items: center;
+    text-align: center;
+    padding-bottom: 30px;
+    padding-top: 20px;
+}
